@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background">
+
+    <ProgressBar
+        android:id="@+id/progress_bar_krs"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone"
+        android:elevation="30dp"
+        android:indeterminateTint="@color/neutral_olive"/>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingBottom="100dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pengisian KRS"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_main" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Semester Genap 2024/2025"
+                android:textSize="14sp"
+                android:textColor="@color/neutral_olive"
+                android:layout_marginBottom="24dp" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="0dp"
+                app:cardBackgroundColor="@color/neutral_cream">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+                        <TextView
+                            android:id="@+id/txt_total_sks"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Total SKS Terpilih"
+                            android:textSize="12sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/text_main"/>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:text="Maks: 24 SKS"
+                            android:textSize="12sp"
+                            android:textColor="@color/neutral_olive"/>
+                    </RelativeLayout>
+
+                    <TextView
+                        android:id="@+id/txt_angka_sks"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0 / 24"
+                        android:textSize="32sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_main"
+                        android:layout_marginTop="4dp"/>
+
+                    <com.google.android.material.progressindicator.LinearProgressIndicator
+                        android:id="@+id/progress_sks"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:progress="0"
+                        app:indicatorColor="@color/neutral_olive"
+                        app:trackColor="@color/white"
+                        app:trackCornerRadius="10dp"
+                        app:trackThickness="8dp"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Daftar Mata Kuliah"
+                android:textStyle="bold"
+                android:textColor="@color/text_main"
+                android:layout_marginBottom="16dp"/>
+
+            <com.google.android.material.card.MaterialCardView style="@style/CardMKStyle">
+                <RelativeLayout style="@style/RelativeMKStyle">
+                    <CheckBox android:id="@+id/cb_mk1" style="@style/CheckBoxMKStyle"/>
+                    <LinearLayout style="@style/LinearMKStyle">
+                        <TextView android:text="TIF. 501 (4 SKS)" style="@style/CodeMKStyle"/>
+                        <TextView android:text="RPL: Implementasi dan Pengujian PL" style="@style/TitleMKStyle"/>
+                    </LinearLayout>
+                </RelativeLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView style="@style/CardMKStyle">
+                <RelativeLayout style="@style/RelativeMKStyle">
+                    <CheckBox android:id="@+id/cb_mk2" style="@style/CheckBoxMKStyle"/>
+                    <LinearLayout style="@style/LinearMKStyle">
+                        <TextView android:text="TIF. 502 (4 SKS)" style="@style/CodeMKStyle"/>
+                        <TextView android:text="Pemograman Web 1" style="@style/TitleMKStyle"/>
+                    </LinearLayout>
+                </RelativeLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView style="@style/CardMKStyle">
+                <RelativeLayout style="@style/RelativeMKStyle">
+                    <CheckBox android:id="@+id/cb_mk3" style="@style/CheckBoxMKStyle"/>
+                    <LinearLayout style="@style/LinearMKStyle">
+                        <TextView android:text="UAP. 005 (2 SKS)" style="@style/CodeMKStyle"/>
+                        <TextView android:text="Kecerdasan Digital" style="@style/TitleMKStyle"/>
+                    </LinearLayout>
+                </RelativeLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView style="@style/CardMKStyle">
+                <RelativeLayout style="@style/RelativeMKStyle">
+                    <CheckBox android:id="@+id/cb_mk4" style="@style/CheckBoxMKStyle"/>
+                    <LinearLayout style="@style/LinearMKStyle">
+                        <TextView android:text="TIF. 503 (4 SKS)" style="@style/CodeMKStyle"/>
+                        <TextView android:text="Mobile Programing 1" style="@style/TitleMKStyle"/>
+                    </LinearLayout>
+                </RelativeLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView style="@style/CardMKStyle">
+                <RelativeLayout style="@style/RelativeMKStyle">
+                    <CheckBox android:id="@+id/cb_mk5" style="@style/CheckBoxMKStyle"/>
+                    <LinearLayout style="@style/LinearMKStyle">
+                        <TextView android:text="TIF. 504 (2 SKS)" style="@style/CodeMKStyle"/>
+                        <TextView android:text="Kriptografi" style="@style/TitleMKStyle"/>
+                    </LinearLayout>
+                </RelativeLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView style="@style/CardMKStyle">
+                <RelativeLayout style="@style/RelativeMKStyle">
+                    <CheckBox android:id="@+id/cb_mk6" style="@style/CheckBoxMKStyle"/>
+                    <LinearLayout style="@style/LinearMKStyle">
+                        <TextView android:text="UAP. 006 (2 SKS)" style="@style/CodeMKStyle"/>
+                        <TextView android:text="Kewirausahaan" style="@style/TitleMKStyle"/>
+                    </LinearLayout>
+                </RelativeLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView style="@style/CardMKStyle">
+                <RelativeLayout style="@style/RelativeMKStyle">
+                    <CheckBox android:id="@+id/cb_mk7" style="@style/CheckBoxMKStyle"/>
+                    <LinearLayout style="@style/LinearMKStyle">
+                        <TextView android:text="TIF. 505 (4 SKS)" style="@style/CodeMKStyle"/>
+                        <TextView android:text="Expert System" style="@style/TitleMKStyle"/>
+                    </LinearLayout>
+                </RelativeLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        app:cardElevation="20dp"
+        app:cardCornerRadius="0dp"
+        app:cardBackgroundColor="@color/white">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_simpan_krs"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_margin="16dp"
+            android:text="SIMPAN KRS ONLINE"
+            android:textStyle="bold"
+            app:cornerRadius="12dp"
+            android:backgroundTint="@color/neutral_olive"
+            android:textColor="@color/white"
+            app:icon="@drawable/ic_upload"
+            app:iconGravity="textStart"/>
+    </com.google.android.material.card.MaterialCardView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

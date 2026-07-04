@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="8dp"
+            app:cardBackgroundColor="@color/white">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="24dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="UNIVERSITAS AISYAH PRINGSEWU"
+                    android:textAlignment="center"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_main"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="BUKTI PEMBAYARAN ONLINE"
+                    android:textAlignment="center"
+                    android:textColor="@color/neutral_olive"
+                    android:textSize="12sp"
+                    android:letterSpacing="0.1"
+                    android:layout_marginTop="4dp"/>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginVertical="20dp"
+                    android:background="@color/neutral_sage"/>
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp">
+                    <TextView android:text="No. Referensi" android:textColor="@color/neutral_grey" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView
+                        android:id="@+id/txt_no_transaksi"
+                        android:text="TRX-20251219-001"
+                        android:layout_alignParentEnd="true"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_main"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp">
+                    <TextView android:text="Tanggal" android:textColor="@color/neutral_grey" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:text="19 Des 2025, 10:45" android:layout_alignParentEnd="true" android:textStyle="bold" android:textColor="@color/text_main" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp">
+                    <TextView android:text="Nama Mahasiswa" android:textColor="@color/neutral_grey" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:text="Ayu Munawaroh" android:layout_alignParentEnd="true" android:textStyle="bold" android:textColor="@color/text_main" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp">
+                    <TextView android:text="Metode Bayar" android:textColor="@color/neutral_grey" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:text="BSI Transfer" android:layout_alignParentEnd="true" android:textStyle="bold" android:textColor="@color/text_main" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </RelativeLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginVertical="20dp"
+                    android:background="@color/neutral_sage"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="TOTAL PEMBAYARAN"
+                    android:textAlignment="center"
+                    android:textSize="12sp"
+                    android:textColor="@color/neutral_grey"/>
+
+                <TextView
+                    android:id="@+id/txt_total_kuitansi"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Rp 2.500.000"
+                    android:textAlignment="center"
+                    android:textSize="32sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/neutral_olive"
+                    android:layout_marginTop="8dp"/>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="20dp"
+                    app:cardBackgroundColor="@color/neutral_peach"
+                    app:cardCornerRadius="8dp"
+                    app:cardElevation="0dp">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:paddingHorizontal="16dp"
+                        android:paddingVertical="6dp"
+                        android:text="BERHASIL / LUNAS"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_main"
+                        android:textSize="12sp"/>
+                </com.google.android.material.card.MaterialCardView>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="32dp"
+                    android:text="Simpan kuitansi digital ini sebagai bukti sah pembayaran administrasi akademik."
+                    android:textAlignment="center"
+                    android:textSize="11sp"
+                    android:fontFamily="sans-serif-light"
+                    android:textColor="@color/neutral_grey" />
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_unduh_pdf"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="24dp"
+            android:text="UNDUH PDF"
+            app:cornerRadius="12dp"
+            android:backgroundTint="@color/neutral_olive"
+            android:textColor="@color/white"
+            android:textStyle="bold" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_kembali"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="KEMBALI KE BERANDA"
+            android:textColor="@color/neutral_grey"
+            android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+</ScrollView>

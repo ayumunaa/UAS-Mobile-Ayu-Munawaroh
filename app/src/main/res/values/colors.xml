@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="neutral_white">#EFEEEE</color>
+    <color name="neutral_peach">#E9CCB1</color>
+    <color name="neutral_mauve">#D3C4BE</color>
+    <color name="neutral_sand">#E4DAC2</color>
+    <color name="neutral_cream">#F4EEE1</color>
+    <color name="neutral_olive">#C4BDAC</color>
+    <color name="neutral_rose">#EBCFC4</color>
+    <color name="neutral_sage">#E8E6D9</color>
+    <color name="neutral_grey">#999999</color>
+    <color name="neutral_off_white">#F3ECE7</color>
+    <color name="soft_mint">#E1EFE3</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_main">#4A4A4A</color>
+    <color name="black"></color>
+</resources>
